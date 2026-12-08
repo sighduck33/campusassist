@@ -1,0 +1,236 @@
+[
+  {
+    "id": "registrar",
+    "name": "Office of the Registrar",
+    "shortName": "Registrar",
+    "category": "academic",
+    "categoryLabel": "Academic & Registration",
+    "description": "Manages official student records, course enrollment, add/drop petitions, transcripts, degree audits, and exam schedules.",
+    "handles": [
+      "Course registration, add/drop, and withdrawal forms",
+      "Official transcripts and enrollment verification letters",
+      "Grade changes, incomplete contracts, and transfer credits",
+      "Final exam conflicts and graduation clearance"
+    ],
+    "doesNotHandle": [
+      "Tuition payment plans or scholarship disbursements",
+      "LMS (Canvas/Blackboard) password resets"
+    ],
+    "location": "Sample: Administration Hall, Room 110",
+    "hours": "Sample: Mon–Fri, 8:30 AM – 4:30 PM",
+    "email": "registrar@campus-demo.example.edu",
+    "phone": "(555) 010-1100",
+    "portalLabel": "Student Records Portal (sample link)",
+    "typicalResponse": "Sample estimate: 1–3 business days",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Confirm your institution's official registrar office hours, room number, and email before visiting."
+  },
+  {
+    "id": "financial-aid",
+    "name": "Financial Aid & Student Accounts",
+    "shortName": "Financial Aid",
+    "category": "financial",
+    "categoryLabel": "Financial Aid & Billing",
+    "description": "Assists with tuition billing, payment plans, financial holds, scholarships, grants, student loans, and emergency micro-grants.",
+    "handles": [
+      "Tuition invoices, late fee appeals, and payment plans",
+      "FAFSA, grants, scholarships, and loan disbursements",
+      "Financial holds affecting registration or transcripts",
+      "Refund checks and short-term emergency financial aid"
+    ],
+    "doesNotHandle": [
+      "Meal plan swipe malfunctions",
+      "Academic probation or course prerequisite overrides"
+    ],
+    "location": "Sample: Student Services Building, Room 204",
+    "hours": "Sample: Mon–Fri, 9:00 AM – 4:00 PM",
+    "email": "finaid-billing@campus-demo.example.edu",
+    "phone": "(555) 010-1200",
+    "portalLabel": "Billing & Aid Portal (sample link)",
+    "typicalResponse": "Sample estimate: 2–4 business days",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Some colleges split Financial Aid and the Bursar/Student Accounts into two separate offices."
+  },
+  {
+    "id": "it-helpdesk",
+    "name": "IT Service Desk",
+    "shortName": "IT Help Desk",
+    "category": "it",
+    "categoryLabel": "IT & Campus Portal",
+    "description": "Provides technical support for campus Wi-Fi, single sign-on (SSO), multi-factor authentication, student email, and learning platforms.",
+    "handles": [
+      "Account lockouts, password resets, and 2FA/MFA issues",
+      "Campus Wi-Fi (eduroam) and dorm ethernet connectivity",
+      "Student email, software licenses, and VPN setup",
+      "LMS login failures and classroom projector issues"
+    ],
+    "doesNotHandle": [
+      "Course content questions or assignment deadline extensions",
+      "Physical room keycards for residence halls"
+    ],
+    "location": "Sample: Science Commons, Ground Floor Desk",
+    "hours": "Sample: Mon–Fri, 8:00 AM – 7:00 PM; Sat 10:00 AM – 4:00 PM",
+    "email": "helpdesk@campus-demo.example.edu",
+    "phone": "(555) 010-1300",
+    "portalLabel": "IT Support Ticketing (sample link)",
+    "typicalResponse": "Sample estimate: Same business day (4–8 hours)",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Check your college's IT status page or syllabus for actual support contacts."
+  },
+  {
+    "id": "housing-dining",
+    "name": "Housing & Dining Services",
+    "shortName": "Housing & Dining",
+    "category": "housing",
+    "categoryLabel": "Housing & Dining",
+    "description": "Oversees residence hall assignments, roommate mediation, maintenance work orders, dorm lockouts, and campus meal plans.",
+    "handles": [
+      "Dorm maintenance requests (plumbing, heating, electrical, pests)",
+      "Room changes, roommate conflicts, and housing contracts",
+      "Residence hall keycard replacements and lockouts",
+      "Meal plan changes, dietary accommodations, and dining dollars"
+    ],
+    "doesNotHandle": [
+      "Off-campus private landlord legal disputes",
+      "Life-safety emergencies such as fire or gas leaks"
+    ],
+    "location": "Sample: Residence Life Center, Suite 102",
+    "hours": "Sample: Mon–Fri, 8:30 AM – 5:00 PM (After-hours RA on call)",
+    "email": "housing@campus-demo.example.edu",
+    "phone": "(555) 010-1400",
+    "portalLabel": "Housing & Work Order Portal (sample link)",
+    "typicalResponse": "Sample estimate: 1–2 business days (urgent repairs faster)",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Use your residence hall's posted RA duty phone for after-hours lockouts."
+  },
+  {
+    "id": "health-counseling",
+    "name": "Student Health & Counseling Center",
+    "shortName": "Health & Counseling",
+    "category": "health",
+    "categoryLabel": "Health & Counseling",
+    "description": "Offers confidential primary medical care, immunization compliance review, short-term mental health counseling, and wellness referrals.",
+    "handles": [
+      "Illness visits, minor injuries, and prescription renewals",
+      "Immunization records and health clearance holds",
+      "Stress, anxiety, burnout, and confidential counseling",
+      "Medical absence documentation guidance and disability referrals"
+    ],
+    "doesNotHandle": [
+      "Life-threatening medical emergencies (call local emergency services)",
+      "Long-term surgical or inpatient hospital care"
+    ],
+    "location": "Sample: Wellness Pavilion, East Wing",
+    "hours": "Sample: Mon–Fri, 8:30 AM – 5:00 PM",
+    "email": "wellness@campus-demo.example.edu",
+    "phone": "(555) 010-1500",
+    "portalLabel": "Patient Health Portal (sample link)",
+    "typicalResponse": "Sample estimate: Same day for triage; 1–2 days for routine inquiries",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Never email sensitive medical details to an unencrypted address; use your school's official patient portal."
+  },
+  {
+    "id": "campus-safety",
+    "name": "Campus Safety & Emergency Services",
+    "shortName": "Campus Safety",
+    "category": "safety",
+    "categoryLabel": "Safety & Emergency",
+    "description": "Coordinates 24/7 campus security, lost and found, safe-walk escorts, incident reporting, theft reports, and parking permits/citations.",
+    "handles": [
+      "Urgent campus safety concerns, threats, or suspicious activity",
+      "Theft, vandalism, harassment, or lost ID/valuables reports",
+      "After-hours safe-walk or shuttle escort requests",
+      "Parking permits, citation appeals, and vehicle jump-starts"
+    ],
+    "doesNotHandle": [
+      "Academic integrity or grade disputes",
+      "Routine dorm plumbing repairs"
+    ],
+    "location": "Sample: Public Safety Annex, North Gate",
+    "hours": "Sample: 24/7 Dispatch; Business window Mon–Fri 8:00 AM – 4:00 PM",
+    "email": "safety@campus-demo.example.edu",
+    "phone": "(555) 010-1911 (Sample — dial local emergency number for real emergencies)",
+    "portalLabel": "Campus Incident & Parking Portal (sample link)",
+    "typicalResponse": "Sample estimate: Immediate for urgent safety calls; 1–3 days for administrative items",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. In a real emergency, always dial your local emergency services (e.g., 911 in the US/Canada, 112 in EU, 112/100 in India)."
+  },
+  {
+    "id": "library",
+    "name": "University Library & Research Commons",
+    "shortName": "Library",
+    "category": "library",
+    "categoryLabel": "Library & Research",
+    "description": "Supports book loans, interlibrary requests, database access, citation tools, course reserves, quiet study rooms, and printing.",
+    "handles": [
+      "Book renewals, overdue fines, and lost-book fee reviews",
+      "Interlibrary loan (ILL) and off-campus journal database access",
+      "Study room reservations and course reserve textbooks",
+      "Research consultations and citation formatting support"
+    ],
+    "doesNotHandle": [
+      "Campus-wide Wi-Fi infrastructure outages",
+      "Course enrollment or degree audit petitions"
+    ],
+    "location": "Sample: Central Library, Level 1 Circulation Desk",
+    "hours": "Sample: Mon–Thu 7:30 AM – 11:00 PM; Fri–Sun 9:00 AM – 8:00 PM",
+    "email": "library@campus-demo.example.edu",
+    "phone": "(555) 010-1600",
+    "portalLabel": "Library Catalog & Room Booking (sample link)",
+    "typicalResponse": "Sample estimate: Within 1 business day",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Confirm local library hours during exam weeks and academic breaks."
+  },
+  {
+    "id": "career-services",
+    "name": "Career & Internship Services",
+    "shortName": "Career Services",
+    "category": "career",
+    "categoryLabel": "Career & Internships",
+    "description": "Helps students with resumes, interview preparation, internship credit coordination, on-campus job boards, and employer fairs.",
+    "handles": [
+      "Resume, CV, and cover letter reviews",
+      "Mock interviews and salary negotiation guidance",
+      "Internship offer letters and CPT/credit coordination pointers",
+      "On-campus student employment and career fair registration"
+    ],
+    "doesNotHandle": [
+      "Visa adjudication (handled by International Student Services)",
+      "Official academic transcript issuance"
+    ],
+    "location": "Sample: Student Union, Suite 315",
+    "hours": "Sample: Mon–Fri, 9:00 AM – 5:00 PM",
+    "email": "careers@campus-demo.example.edu",
+    "phone": "(555) 010-1700",
+    "portalLabel": "Campus Job Board (sample link)",
+    "typicalResponse": "Sample estimate: 1–2 business days",
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. International students seeking off-campus work authorization should also verify requirements with their institution's International Student Office."
+  },
+  {
+    "id": "student-services-general",
+    "name": "General Student Services Desk",
+    "shortName": "Student Services",
+    "category": "academic",
+    "categoryLabel": "General Triage",
+    "description": "Central information desk that routes multi-department, unusual, or unclear student questions to the right campus office.",
+    "handles": [
+      "Initial routing when an issue spans multiple departments",
+      "General campus policy or directory inquiries",
+      "Connecting students with an academic advisor or dean of students"
+    ],
+    "doesNotHandle": [
+      "Life-threatening emergencies",
+      "Unrelated off-campus commercial matters"
+    ],
+    "location": "Sample: Student Union, Main Atrium Information Desk",
+    "hours": "Sample: Mon–Fri, 8:30 AM – 5:00 PM",
+    "email": "studentservices@campus-demo.example.edu",
+    "phone": "(555) 010-1000",
+    "portalLabel": "General Inquiry Form (sample link)",
+    "typicalResponse": "Sample estimate: 1–2 business days",
+    "isFallback": true,
+    "verificationStatus": "sample_placeholder",
+    "verificationNote": "Illustrative demo contact details. Most campuses have an equivalent One-Stop Center, Student Affairs Desk, or Dean of Students office."
+  }
+]

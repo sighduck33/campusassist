@@ -1,0 +1,982 @@
+[
+  {
+    "id": "course-registration-add-drop",
+    "departmentId": "registrar",
+    "category": "academic",
+    "title": "Course Registration, Add/Drop, or Schedule Conflict",
+    "summary": "Guidance for blocked enrollment, prerequisite errors, late add/drop petitions, waitlists, or overlapping class/exam schedules.",
+    "phrases": [
+      "add drop",
+      "drop a class",
+      "drop course",
+      "register for class",
+      "course registration",
+      "registration blocked",
+      "registration hold",
+      "prerequisite error",
+      "exam conflict",
+      "time conflict",
+      "withdraw from class",
+      "late withdrawal",
+      "credit overload",
+      "waitlist"
+    ],
+    "keywords": [
+      "register",
+      "registration",
+      "enroll",
+      "enrollment",
+      "course",
+      "class",
+      "drop",
+      "withdraw",
+      "withdrawal",
+      "schedule",
+      "prerequisite",
+      "prereq",
+      "credit",
+      "credits",
+      "waitlisted",
+      "exam",
+      "section",
+      "advisor",
+      "seat"
+    ],
+    "negativeKeywords": ["wifi", "password", "dorm", "roommate", "plumbing"],
+    "typicalTimeline": "General benchmark: Check your academic calendar immediately; add/drop deadlines are strict.",
+    "emailSubjectTemplate": "Registration Assistance Request — [Course Code] — [Student ID]",
+    "nextSteps": [
+      {
+        "id": "reg-1",
+        "title": "Check the exact error code or hold message",
+        "detail": "Take a screenshot of the enrollment portal error (e.g., prerequisite missing, department consent required, or administrative hold).",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "reg-2",
+        "title": "Verify add/drop and withdrawal deadlines",
+        "detail": "Confirm whether the term is still in open add/drop or requires a late petition with instructor and advisor signatures.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "reg-3",
+        "title": "Request instructor permission if a prerequisite or capacity block applies",
+        "detail": "Email the course instructor briefly explaining your background and include the course section number (CRN).",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "reg-4",
+        "title": "Submit the form to the Registrar window or portal",
+        "detail": "Illustrative sample workflow: Upload the signed Add/Drop Petition through the Student Records Portal and keep your confirmation number.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Student ID number", "required": true, "note": "Include on all forms and emails." },
+      { "name": "Course code and section/CRN", "required": true, "note": "Identifies the exact class meeting time." },
+      { "name": "Screenshot of registration error", "required": false, "note": "Speeds up troubleshooting with staff." },
+      { "name": "Instructor approval email", "required": false, "note": "Needed for overrides, closed classes, or late adds." }
+    ],
+    "verificationNote": "General academic workflow is standard across most colleges; exact petition names and deadlines are institution-specific."
+  },
+  {
+    "id": "transcript-grade-audit",
+    "departmentId": "registrar",
+    "category": "academic",
+    "title": "Transcripts, Enrollment Verification, or Grade Review",
+    "summary": "Support for ordering official transcripts, proving active student status, fixing transcript errors, or transferring credits.",
+    "phrases": [
+      "official transcript",
+      "unofficial transcript",
+      "enrollment verification",
+      "proof of enrollment",
+      "grade change",
+      "wrong grade",
+      "missing grade",
+      "transfer credit",
+      "degree audit",
+      "graduation application",
+      "diploma",
+      "bonafide certificate"
+    ],
+    "keywords": [
+      "transcript",
+      "transcripts",
+      "grade",
+      "grades",
+      "gpa",
+      "verification",
+      "certificate",
+      "bonafide",
+      "diploma",
+      "degree",
+      "graduation",
+      "audit",
+      "transfer",
+      "incomplete",
+      "marks",
+      "marksheet"
+    ],
+    "negativeKeywords": ["wifi", "meal", "parking", "lockout"],
+    "typicalTimeline": "General benchmark: Electronic transcripts typically process within 1–5 business days; grade updates require instructor submission.",
+    "emailSubjectTemplate": "Academic Record / Transcript Inquiry — [Student ID]",
+    "nextSteps": [
+      {
+        "id": "tr-1",
+        "title": "Review your unofficial record first",
+        "detail": "Verify that all expected term grades and degree requirements have posted before ordering an official copy.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "tr-2",
+        "title": "Confirm whether the recipient requires sealed/official delivery",
+        "detail": "Many internships accept unofficial PDFs; employers, insurers, or graduate schools usually require direct official delivery.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "tr-3",
+        "title": "For wrong or missing grades, contact your instructor first",
+        "detail": "Registrars generally cannot alter a grade without a formal grade-change authorization submitted by the course instructor.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "tr-4",
+        "title": "Check for any account holds blocking release",
+        "detail": "Illustrative sample rule: Confirm with Student Accounts if a billing hold applies to transcript processing under your local regulations.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Photo ID & Student ID number", "required": true, "note": "Required for identity verification." },
+      { "name": "Recipient email or mailing address", "required": true, "note": "For official transcript or verification delivery." },
+      { "name": "Course syllabus (transfer credits only)", "required": false, "note": "Needed if requesting equivalency evaluation." }
+    ],
+    "verificationNote": "Transcript release policies and fees vary by institution and local law."
+  },
+  {
+    "id": "tuition-billing-hold",
+    "departmentId": "financial-aid",
+    "category": "financial",
+    "title": "Tuition Billing, Payment Plan, or Financial Hold",
+    "summary": "Steps for resolving unexpected fee charges, setting up installment plans, appealing late fees, or lifting a financial hold.",
+    "phrases": [
+      "tuition bill",
+      "payment plan",
+      "financial hold",
+      "late fee",
+      "fee waiver",
+      "billing error",
+      "overcharged",
+      "bursar hold",
+      "account balance",
+      "pay tuition",
+      "refund check",
+      "tuition refund"
+    ],
+    "keywords": [
+      "tuition",
+      "bill",
+      "billing",
+      "fee",
+      "fees",
+      "payment",
+      "invoice",
+      "balance",
+      "refund",
+      "bursar",
+      "charge",
+      "charges",
+      "overcharge",
+      "installment",
+      "receipt",
+      "hold"
+    ],
+    "negativeKeywords": ["library", "parking", "wifi", "printer"],
+    "typicalTimeline": "General benchmark: Contact Student Accounts before the billing due date to avoid late fees or course drops.",
+    "emailSubjectTemplate": "Student Account / Billing Inquiry — [Student ID]",
+    "nextSteps": [
+      {
+        "id": "fin-1",
+        "title": "Download your itemized term statement",
+        "detail": "Identify the specific charge code, date posted, and whether anticipated financial aid has been subtracted yet.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "fin-2",
+        "title": "Gather payment confirmations or receipts",
+        "detail": "If a payment was already sent via wire, bank transfer, or sponsor, collect the transaction ID and date.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "fin-3",
+        "title": "Request a payment plan or temporary hold review",
+        "detail": "If you cannot pay the full balance immediately, ask about monthly installment options or short-term deferments while aid processes.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "fin-4",
+        "title": "Submit billing dispute to Student Accounts",
+        "detail": "Illustrative sample workflow: Send itemized dispute details to finaid-billing@campus-demo.example.edu using your campus email.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Student ID number", "required": true, "note": "Do not email full credit card numbers or SSNs." },
+      { "name": "Itemized fee statement PDF", "required": true, "note": "Highlights the charge in question." },
+      { "name": "Payment receipt / transaction reference", "required": false, "note": "Needed if a payment is missing from your account." }
+    ],
+    "verificationNote": "Never transmit full bank account, card, or government ID numbers over plain email."
+  },
+  {
+    "id": "scholarship-aid-disbursement",
+    "departmentId": "financial-aid",
+    "category": "financial",
+    "title": "Scholarships, Grants, Loans, or Aid Disbursement",
+    "summary": "Help with pending financial aid, FAFSA verification, scholarship renewals, work-study eligibility, or emergency student grants.",
+    "phrases": [
+      "financial aid",
+      "scholarship disbursement",
+      "aid not disbursed",
+      "emergency grant",
+      "student loan",
+      "fafsa verification",
+      "award letter",
+      "scholarship renewal",
+      "outside scholarship",
+      "work study",
+      "cannot afford"
+    ],
+    "keywords": [
+      "scholarship",
+      "scholarships",
+      "grant",
+      "grants",
+      "fafsa",
+      "loan",
+      "loans",
+      "aid",
+      "stipend",
+      "disbursement",
+      "disbursed",
+      "award",
+      "funding",
+      "budget",
+      "afford",
+      "hardship"
+    ],
+    "negativeKeywords": ["roommate", "wifi", "printer"],
+    "typicalTimeline": "General benchmark: Aid disbursements typically happen near the start of each term after enrollment units are verified.",
+    "emailSubjectTemplate": "Financial Aid / Scholarship Status — [Student ID]",
+    "nextSteps": [
+      {
+        "id": "aid-1",
+        "title": "Check for incomplete verification tasks",
+        "detail": "Log in to your aid portal and check your 'To-Do' list for missing tax transcripts, entrance counseling, or promissory notes.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "aid-2",
+        "title": "Verify enrolled credit count",
+        "detail": "Most grants and scholarships require full-time or half-time active credits (waitlisted classes usually do not count).",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "aid-3",
+        "title": "Ask about emergency hardship funds if facing urgent expenses",
+        "detail": "Many colleges maintain short-term emergency grants for unexpected food, housing, medical, or laptop emergencies.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "aid-4",
+        "title": "Book a 15-minute advisor review",
+        "detail": "Illustrative sample workflow: Schedule a counselor slot via the Billing & Aid Portal with your award letter ready.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Award letter or scholarship confirmation", "required": true, "note": "Shows expected amount and conditions." },
+      { "name": "Current term class schedule", "required": false, "note": "Helps verify credit-hour eligibility." },
+      { "name": "Supporting hardship documentation", "required": false, "note": "Only if applying for an appeal or emergency grant." }
+    ],
+    "verificationNote": "Eligibility rules differ by institution, citizenship status, and funding agency."
+  },
+  {
+    "id": "it-account-login-mfa",
+    "departmentId": "it-helpdesk",
+    "category": "it",
+    "title": "Account Lockout, Password Reset, or MFA/2FA Issue",
+    "summary": "Recovery guidance when locked out of campus email, single sign-on (SSO), Canvas/Blackboard, or a two-factor authenticator app.",
+    "phrases": [
+      "password reset",
+      "forgot password",
+      "locked out",
+      "cannot log in",
+      "cant log in",
+      "login failed",
+      "two factor",
+      "multi factor",
+      "new phone",
+      "lost phone",
+      "authenticator app",
+      "student email",
+      "canvas login",
+      "portal login"
+    ],
+    "keywords": [
+      "password",
+      "login",
+      "signin",
+      "sso",
+      "mfa",
+      "2fa",
+      "duo",
+      "authenticator",
+      "email",
+      "outlook",
+      "gmail",
+      "canvas",
+      "blackboard",
+      "moodle",
+      "lms",
+      "locked",
+      "account",
+      "portal",
+      "otp"
+    ],
+    "negativeKeywords": ["dorm", "door", "room", "key", "tuition"],
+    "typicalTimeline": "General benchmark: Password/MFA resets require identity confirmation and usually finish within a few hours.",
+    "emailSubjectTemplate": "Account Access / MFA Reset Request — [Username]",
+    "nextSteps": [
+      {
+        "id": "it-1",
+        "title": "Try the self-service password reset first",
+        "detail": "Test in a private/incognito browser window to rule out cached credentials or expired cookies.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "it-2",
+        "title": "If you replaced your phone, request an MFA bypass code",
+        "detail": "Support staff will verify your identity before issuing a temporary code so you can enroll your new device.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "it-3",
+        "title": "Notify instructors if a deadline is within 24 hours",
+        "detail": "If an LMS outage or lockout prevents submitting an assignment, email your instructor from a verified address with your IT ticket number.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "it-4",
+        "title": "Visit or call the IT Service Desk with photo ID",
+        "detail": "Illustrative sample workflow: Call (555) 010-1300 or visit Science Commons Ground Floor for identity-verified account recovery.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Government or Student Photo ID", "required": true, "note": "Required for in-person or video identity verification." },
+      { "name": "Campus username / Student ID", "required": true, "note": "Never share your actual password with anyone." },
+      { "name": "Screenshot of exact error message", "required": false, "note": "Helps distinguish SSO errors from course enrollment issues." }
+    ],
+    "verificationNote": "Legitimate campus IT staff will never ask you to email or tell them your password."
+  },
+  {
+    "id": "it-wifi-network-software",
+    "departmentId": "it-helpdesk",
+    "category": "it",
+    "title": "Campus Wi-Fi, Network, or Software License Issue",
+    "summary": "Troubleshooting for eduroam Wi-Fi drops, dorm ethernet ports, VPN access, and campus-licensed software installations.",
+    "phrases": [
+      "campus wifi",
+      "wifi not working",
+      "eduroam",
+      "no internet",
+      "slow internet",
+      "ethernet port",
+      "vpn setup",
+      "software license",
+      "microsoft office",
+      "projector broken",
+      "lab computer"
+    ],
+    "keywords": [
+      "wifi",
+      "wi-fi",
+      "internet",
+      "network",
+      "eduroam",
+      "ethernet",
+      "vpn",
+      "software",
+      "matlab",
+      "adobe",
+      "laptop",
+      "computer",
+      "projector",
+      "router",
+      "connection",
+      "disconnecting"
+    ],
+    "negativeKeywords": ["plumbing", "scholarship", "transcript"],
+    "typicalTimeline": "General benchmark: Known outages are posted on campus IT status pages; individual port repairs take 1–2 business days.",
+    "emailSubjectTemplate": "Network / Software Support — [Building & Room]",
+    "nextSteps": [
+      {
+        "id": "net-1",
+        "title": "Forget and reconnect to the campus network",
+        "detail": "Remove the saved Wi-Fi profile, restart your device, and sign in with your full campus email address (not just username).",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "net-2",
+        "title": "Check whether other devices are affected",
+        "detail": "Note the exact building, floor, room number, and time of failure so technicians can locate the nearest access point.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "net-3",
+        "title": "Open an IT ticket with device details",
+        "detail": "Illustrative sample workflow: Include your OS version, MAC address (for ethernet), and location in the IT Support Ticketing form.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Building and room number", "required": true, "note": "Needed to pinpoint dead zones or broken wall jacks." },
+      { "name": "Device OS and model", "required": false, "note": "Example: Windows 11, macOS, iOS, Android." },
+      { "name": "Device MAC address", "required": false, "note": "Usually required for game consoles or wired dorm ethernet." }
+    ],
+    "verificationNote": "Check your institution's official Wi-Fi onboarding installer before manually accepting network certificates."
+  },
+  {
+    "id": "housing-maintenance-lockout",
+    "departmentId": "housing-dining",
+    "category": "housing",
+    "title": "Dorm Maintenance, Repair, or Room Lockout",
+    "summary": "Reporting broken heating/AC, leaks, electrical outlets, pests, furniture damage, or residence hall keycard lockouts.",
+    "phrases": [
+      "locked out of room",
+      "locked out of dorm",
+      "lost room key",
+      "keycard not working",
+      "water leak",
+      "broken ac",
+      "no hot water",
+      "no heat",
+      "heating broken",
+      "maintenance request",
+      "work order",
+      "pest control",
+      "mold in room",
+      "clogged drain"
+    ],
+    "keywords": [
+      "dorm",
+      "hostel",
+      "maintenance",
+      "repair",
+      "broken",
+      "leak",
+      "leaking",
+      "plumbing",
+      "toilet",
+      "shower",
+      "sink",
+      "heater",
+      "heating",
+      "ac",
+      "air",
+      "mold",
+      "bugs",
+      "pest",
+      "cockroach",
+      "keycard",
+      "key",
+      "door",
+      "lock",
+      "window",
+      "furniture",
+      "bed",
+      "outlet",
+      "light"
+    ],
+    "negativeKeywords": ["password", "wifi", "eduroam", "canvas"],
+    "typicalTimeline": "General benchmark: Urgent leaks/lockouts are prioritized immediately; routine repairs take 1–5 business days.",
+    "emailSubjectTemplate": "Maintenance / Facility Request — [Hall & Room Number]",
+    "nextSteps": [
+      {
+        "id": "hm-1",
+        "title": "Determine if the issue is an active hazard",
+        "detail": "For active flooding, power outages, broken exterior locks, or gas smells, call the 24/7 duty phone or Campus Safety immediately rather than waiting on email.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hm-2",
+        "title": "Document the issue clearly with photos",
+        "detail": "Take 1–2 well-lit photos and note when the problem started so facilities staff bring the right parts.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hm-3",
+        "title": "Submit an official work order",
+        "detail": "Illustrative sample workflow: Log into the Housing & Work Order Portal, select your hall/room, and specify entry permission.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Residence hall name & room number", "required": true, "note": "Essential for dispatching maintenance." },
+      { "name": "Photo of the issue", "required": false, "note": "Helpful for plumbing, mold, or damage reports." },
+      { "name": "Student ID (for lockouts)", "required": false, "note": "RA staff verify identity before opening a room." }
+    ],
+    "verificationNote": "Never attempt electrical or plumbing repairs yourself in campus housing."
+  },
+  {
+    "id": "housing-roommate-mealplan",
+    "departmentId": "housing-dining",
+    "category": "housing",
+    "title": "Roommate Conflict, Room Change, or Meal Plan",
+    "summary": "Support for roommate mediation, room swap petitions, housing cancellations, dining swipe errors, or dietary accommodations.",
+    "phrases": [
+      "roommate conflict",
+      "roommate problem",
+      "room change",
+      "switch rooms",
+      "housing assignment",
+      "housing contract",
+      "cancel housing",
+      "meal plan",
+      "dining dollars",
+      "food allergy",
+      "dining hall",
+      "noise complaint"
+    ],
+    "keywords": [
+      "roommate",
+      "housing",
+      "residence",
+      "hall",
+      "hostel",
+      "room",
+      "swap",
+      "relocate",
+      "transfer",
+      "meal",
+      "dining",
+      "cafeteria",
+      "mess",
+      "food",
+      "allergy",
+      "dietary",
+      "swipe",
+      "noise",
+      "ra"
+    ],
+    "negativeKeywords": ["transcript", "tuition", "scholarship"],
+    "typicalTimeline": "General benchmark: Room change requests typically begin after an RA mediation step, unless safety is involved.",
+    "emailSubjectTemplate": "Housing / Dining Inquiry — [Hall & Room] — [Student ID]",
+    "nextSteps": [
+      {
+        "id": "hr-1",
+        "title": "Review your roommate agreement or housing contract",
+        "detail": "Note the specific expectations (quiet hours, guests, cleanliness) or meal-plan change window deadlines.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hr-2",
+        "title": "Reach out to your Resident Assistant (RA) for mediation",
+        "detail": "RAs are trained to facilitate structured, neutral conversations before escalating to a formal room transfer.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hr-3",
+        "title": "Escalate immediately if you feel unsafe",
+        "detail": "If a conflict involves threats, harassment, or intimidation, skip peer mediation and contact Residence Life leadership or Campus Safety directly.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hr-4",
+        "title": "Submit a formal change request",
+        "detail": "Illustrative sample workflow: Use the Housing Portal to submit a Room Transfer or Meal Plan Adjustment form.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Student ID & current room assignment", "required": true, "note": "Required for housing/dining account lookup." },
+      { "name": "Brief factual summary of issue/dates", "required": false, "note": "Helpful for mediation or contract appeals." },
+      { "name": "Medical documentation (dietary/housing accommodation)", "required": false, "note": "Submitted through Disability/Health Services, not plain email." }
+    ],
+    "verificationNote": "Contract cancellation fees and meal-plan change windows vary widely by institution."
+  },
+  {
+    "id": "health-medical-counseling",
+    "departmentId": "health-counseling",
+    "category": "health",
+    "title": "Physical Health, Mental Health, or Immunization Compliance",
+    "summary": "Confidential medical visits, immunization holds, sick-note guidance, and counseling support for stress, anxiety, or burnout.",
+    "phrases": [
+      "mental health",
+      "feeling overwhelmed",
+      "panic attack",
+      "severe anxiety",
+      "counseling appointment",
+      "see a therapist",
+      "see a doctor",
+      "sick note",
+      "medical leave",
+      "medical excuse",
+      "immunization hold",
+      "vaccine record",
+      "health insurance waiver",
+      "tb test"
+    ],
+    "keywords": [
+      "health",
+      "sick",
+      "fever",
+      "flu",
+      "doctor",
+      "nurse",
+      "clinic",
+      "injury",
+      "prescription",
+      "medication",
+      "counseling",
+      "therapist",
+      "therapy",
+      "stress",
+      "anxiety",
+      "depressed",
+      "depression",
+      "burnout",
+      "overwhelmed",
+      "lonely",
+      "grief",
+      "vaccine",
+      "immunization",
+      "vaccination",
+      "medical",
+      "wellness"
+    ],
+    "negativeKeywords": ["wifi", "parking", "library", "book"],
+    "typicalTimeline": "General benchmark: Same-day nurse/counseling triage is commonly available for acute concerns.",
+    "emailSubjectTemplate": "Appointment Inquiry — [Student ID] (Do not include medical details)",
+    "nextSteps": [
+      {
+        "id": "hc-1",
+        "title": "Use a secure portal or phone for private health info",
+        "detail": "Avoid emailing sensitive diagnoses, symptoms, or records over standard campus email.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hc-2",
+        "title": "Book a triage or intake appointment",
+        "detail": "State whether you need a medical visit, immunization clearance review, or confidential counseling intake.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hc-3",
+        "title": "Communicate with professors early if missing classes",
+        "detail": "You do not need to disclose personal medical details to instructors; simply notify them you are unwell and ask about makeup policies.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "hc-4",
+        "title": "Upload immunization proofs via the health portal",
+        "detail": "Illustrative sample workflow: Upload official vaccine PDFs through the Patient Health Portal so staff can clear health holds.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Student ID card", "required": true, "note": "Bring to clinic check-in." },
+      { "name": "Insurance card (if applicable)", "required": false, "note": "Needed for off-campus labs or prescriptions." },
+      { "name": "Official immunization record", "required": false, "note": "Required for clearing vaccination compliance holds." }
+    ],
+    "verificationNote": "This tool does not provide medical advice. If you are in immediate crisis or danger, contact local emergency services or a crisis hotline immediately."
+  },
+  {
+    "id": "safety-incident-lostfound",
+    "departmentId": "campus-safety",
+    "category": "safety",
+    "title": "Safety Report, Theft, Lost & Found, or Safe Escort",
+    "summary": "Reporting stolen items, suspicious behavior, harassment, lost campus ID/valuables, or requesting an after-hours walking escort.",
+    "phrases": [
+      "stolen laptop",
+      "stolen bike",
+      "item stolen",
+      "lost wallet",
+      "lost id",
+      "lost phone",
+      "lost and found",
+      "safe walk",
+      "walking escort",
+      "feel unsafe",
+      "suspicious person",
+      "file a report",
+      "incident report",
+      "campus police",
+      "security escort"
+    ],
+    "keywords": [
+      "safety",
+      "security",
+      "police",
+      "stolen",
+      "theft",
+      "robbed",
+      "lost",
+      "found",
+      "missing",
+      "wallet",
+      "bike",
+      "harassment",
+      "stalking",
+      "threat",
+      "unsafe",
+      "escort",
+      "vandalism",
+      "accident",
+      "incident",
+      "badge"
+    ],
+    "negativeKeywords": ["transcript", "gpa", "fafsa", "meal"],
+    "typicalTimeline": "General benchmark: Active threats require immediate phone dispatch; non-emergency reports are processed within 1 business day.",
+    "emailSubjectTemplate": "Non-Emergency Incident / Lost & Found Inquiry — [Date]",
+    "nextSteps": [
+      {
+        "id": "sf-1",
+        "title": "Prioritize your immediate physical safety",
+        "detail": "Move to a well-lit, populated area or secure building. For any active threat or injury, call emergency services immediately.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "sf-2",
+        "title": "Record key details while fresh",
+        "detail": "Write down the exact location, approximate time, item description/serial number (for theft or loss), and any witness names.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "sf-3",
+        "title": "Deactivate lost campus ID cards or payment cards",
+        "detail": "Freeze lost debit/credit cards immediately and report missing campus IDs so building access can be disabled.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "sf-4",
+        "title": "File a report with Campus Safety",
+        "detail": "Illustrative sample workflow: Submit non-emergency logs through the Campus Incident Portal or visit the Public Safety Annex.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Approximate time, date, and location", "required": true, "note": "Helps officers check logs or lost-and-found bins." },
+      { "name": "Serial number / proof of ownership", "required": false, "note": "Valuable for stolen laptops, phones, or bicycles." },
+      { "name": "Photos or screenshots (if applicable)", "required": false, "note": "Preserve evidence without altering original files." }
+    ],
+    "verificationNote": "For real emergencies, always dial your local emergency number rather than relying on an online form."
+  },
+  {
+    "id": "safety-parking-citations",
+    "departmentId": "campus-safety",
+    "category": "safety",
+    "title": "Parking Permit, Ticket Appeal, or Campus Vehicle Help",
+    "summary": "Applying for student parking passes, appealing a citation, reporting a disabled vehicle, or checking lot rules.",
+    "phrases": [
+      "parking permit",
+      "parking pass",
+      "parking ticket",
+      "citation appeal",
+      "car towed",
+      "parking fine",
+      "lot closed",
+      "visitor parking",
+      "jump start"
+    ],
+    "keywords": [
+      "parking",
+      "permit",
+      "citation",
+      "ticket",
+      "towed",
+      "tow",
+      "vehicle",
+      "garage",
+      "decal",
+      "meter"
+    ],
+    "negativeKeywords": ["library", "book", "tuition", "plane"],
+    "typicalTimeline": "General benchmark: Most campuses require citation appeals to be filed within 7–14 days of issuance.",
+    "emailSubjectTemplate": "Parking Permit / Citation Inquiry — [License Plate / Citation #]",
+    "nextSteps": [
+      {
+        "id": "pk-1",
+        "title": "Check the appeal deadline on the citation",
+        "detail": "Late appeals are commonly denied automatically, and unpaid tickets can accrue late fees.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "pk-2",
+        "title": "Collect supporting evidence",
+        "detail": "Photograph unclear signage, valid permit receipts, or active meter receipts if contesting a ticket.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "pk-3",
+        "title": "Submit appeal or permit request online",
+        "detail": "Illustrative sample workflow: File via the Campus Incident & Parking Portal using your citation number and plate.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Citation number & license plate", "required": true, "note": "Found on the printed or emailed ticket." },
+      { "name": "Vehicle registration (new permits)", "required": false, "note": "Required when purchasing a term parking pass." },
+      { "name": "Photos or payment receipt (appeals)", "required": false, "note": "Strengthens a factual appeal." }
+    ],
+    "verificationNote": "On some campuses, Parking & Transportation is a standalone office separate from Campus Safety."
+  },
+  {
+    "id": "library-loans-research",
+    "departmentId": "library",
+    "category": "library",
+    "title": "Book Loans, Fines, Study Rooms, or Database Access",
+    "summary": "Help renewing books, contesting overdue/lost-item fines, booking study rooms, requesting interlibrary loans, or accessing journals.",
+    "phrases": [
+      "overdue book",
+      "library fine",
+      "renew book",
+      "lost library book",
+      "study room",
+      "book a room",
+      "interlibrary loan",
+      "journal access",
+      "research paper",
+      "course reserve",
+      "citation help",
+      "off campus database"
+    ],
+    "keywords": [
+      "library",
+      "book",
+      "books",
+      "textbook",
+      "overdue",
+      "fine",
+      "fines",
+      "renew",
+      "renewal",
+      "borrow",
+      "loan",
+      "journal",
+      "article",
+      "database",
+      "jstor",
+      "ieee",
+      "citation",
+      "research",
+      "librarian",
+      "reserve",
+      "printing",
+      "printer"
+    ],
+    "negativeKeywords": ["student loan", "fafsa", "tuition", "dorm", "parking"],
+    "typicalTimeline": "General benchmark: Renewals and study rooms are immediate online; interlibrary loans take 2–7 business days.",
+    "emailSubjectTemplate": "Library Assistance Request — [Book Title / Resource]",
+    "nextSteps": [
+      {
+        "id": "lib-1",
+        "title": "Check your library account for holds or due dates",
+        "detail": "Items without another patron's hold can usually be renewed online before the due date.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "lib-2",
+        "title": "Access journal databases through the library proxy link",
+        "detail": "Searching directly on publisher sites often triggers paywalls; starting from the library catalog authenticates your student access.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "lib-3",
+        "title": "Contact circulation for lost-book replacements or fine reviews",
+        "detail": "Illustrative sample workflow: Email library@campus-demo.example.edu before buying a replacement copy to confirm edition rules.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Student ID / Library barcode", "required": true, "note": "Identifies your borrower record." },
+      { "name": "Book title, call number, or article DOI", "required": false, "note": "Required for interlibrary loan or paywall help." }
+    ],
+    "verificationNote": "Loan periods and fine waiver policies depend on your university library's circulation policy."
+  },
+  {
+    "id": "career-internship-resume",
+    "departmentId": "career-services",
+    "category": "career",
+    "title": "Resume Review, Internships, or On-Campus Jobs",
+    "summary": "Actionable guidance for reviewing resumes/CVs, finding internships, registering for career fairs, or preparing for interviews.",
+    "phrases": [
+      "resume review",
+      "cover letter",
+      "mock interview",
+      "find an internship",
+      "internship credit",
+      "offer letter",
+      "career fair",
+      "on campus job",
+      "part time job",
+      "job search",
+      "linkedin profile",
+      "placement cell"
+    ],
+    "keywords": [
+      "career",
+      "resume",
+      "cv",
+      "internship",
+      "internships",
+      "intern",
+      "job",
+      "jobs",
+      "interview",
+      "employer",
+      "recruiter",
+      "hiring",
+      "placement",
+      "portfolio",
+      "linkedin",
+      "networking",
+      "offer"
+    ],
+    "negativeKeywords": ["wifi", "plumbing", "transcript", "vaccine"],
+    "typicalTimeline": "General benchmark: Drop-in resume reviews are often offered weekly; allow 1–2 weeks before internship credit deadlines.",
+    "emailSubjectTemplate": "Career Services Appointment Request — [Major / Grad Year]",
+    "nextSteps": [
+      {
+        "id": "car-1",
+        "title": "Prepare a one-page draft tailored to a real role",
+        "detail": "Bring both your current resume PDF and 1–2 target job descriptions so advisors can give concrete, role-specific feedback.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "car-2",
+        "title": "If seeking academic credit for an internship, check department approval",
+        "detail": "Internship credit usually requires an official offer letter, job description, and a faculty sponsor before work starts.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "car-3",
+        "title": "International students: confirm work authorization first",
+        "detail": "Never start off-campus employment before securing required authorization (e.g., CPT/OPT or local equivalent) from your International Student Office.",
+        "verificationStatus": "verified_general"
+      },
+      {
+        "id": "car-4",
+        "title": "Schedule an advisor review session",
+        "detail": "Illustrative sample workflow: Upload your draft to the Campus Job Board and reserve a 30-minute review slot.",
+        "verificationStatus": "sample_placeholder"
+      }
+    ],
+    "requiredDocuments": [
+      { "name": "Current resume or CV (PDF)", "required": false, "note": "Even a rough draft is fine to start." },
+      { "name": "Target job posting link", "required": false, "note": "Helps tailor keywords and bullet points." },
+      { "name": "Signed offer letter (internship credit only)", "required": false, "note": "Must list dates, hours, and supervisor contact." }
+    ],
+    "verificationNote": "Credit eligibility and visa work authorization rules are governed by your academic department and national regulations."
+  }
+]

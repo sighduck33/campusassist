@@ -1,0 +1,236 @@
+[
+  {
+    "id": "faq-01",
+    "departmentId": "registrar",
+    "category": "academic",
+    "categoryLabel": "Academic & Registration",
+    "type": "Procedure",
+    "question": "How do I add or drop a course after the online registration portal closes?",
+    "answer": "Once the self-service add/drop window ends, most colleges require a late petition rather than an online change. You typically need written approval from both the course instructor and your academic advisor before the Registrar can process the change.",
+    "steps": [
+      "Check the academic calendar to verify whether you are in the late add/drop period or the withdrawal ('W' grade) period.",
+      "Email the instructor with the exact course code, section/CRN, and brief reason for your request.",
+      "Confirm with Financial Aid if dropping below full-time credits could affect your grants or scholarships.",
+      "Submit the completed petition form and approval emails to the Registrar."
+    ],
+    "documents": ["Student ID number", "Course code & CRN", "Instructor approval email"],
+    "samplePrompt": "I need to drop a class after the add drop deadline because of a schedule conflict.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "Standard higher-education registration workflow. Exact deadlines and late fees are institution-specific."
+  },
+  {
+    "id": "faq-02",
+    "departmentId": "registrar",
+    "category": "academic",
+    "categoryLabel": "Academic & Registration",
+    "type": "FAQ",
+    "question": "What is the difference between an official and an unofficial transcript?",
+    "answer": "An unofficial transcript is usually a free PDF you can view inside your student portal for advising or initial internship screening. An official transcript is signed, sealed, or cryptographically certified and sent directly by the Registrar to an employer, scholarship body, or university.",
+    "samplePrompt": "How do I request an official transcript for my graduate school application?",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General academic standard."
+  },
+  {
+    "id": "faq-03",
+    "departmentId": "registrar",
+    "category": "academic",
+    "categoryLabel": "Academic & Registration",
+    "type": "FAQ",
+    "question": "What should I do if two of my final exams are scheduled at the exact same time?",
+    "answer": "Report overlapping final exams as early in the term as possible—usually at least 2–3 weeks before finals week. Contact both instructors and follow your Registrar's exam-conflict form so one instructor can arrange an alternate sitting.",
+    "samplePrompt": "I have a final exam conflict where two exams overlap on the same afternoon.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General academic standard. Check your syllabus for instructor notice deadlines."
+  },
+  {
+    "id": "faq-04",
+    "departmentId": "financial-aid",
+    "category": "financial",
+    "categoryLabel": "Financial Aid & Billing",
+    "type": "Procedure",
+    "question": "My account has a financial hold blocking course registration. How do I resolve it?",
+    "answer": "A financial hold usually means an unpaid prior-term balance or pending documentation on Student Accounts. Only the billing/financial aid office can lift a financial hold—the Registrar cannot override it directly.",
+    "steps": [
+      "Open your itemized student account statement to see the exact balance causing the hold.",
+      "Check if anticipated scholarships or loans are delayed due to missing verification tasks.",
+      "Contact Financial Aid & Student Accounts to set up an approved payment plan or confirm pending aid.",
+      "Illustrative sample timeline: Allow 1 business day after payment clears for the hold to lift automatically."
+    ],
+    "documents": ["Student ID number", "Itemized billing statement", "Payment receipt (if already paid)"],
+    "samplePrompt": "I have a financial hold on my account that is blocking my course registration.",
+    "verificationStatus": "sample_placeholder",
+    "sourceNote": "Processing timeline is an illustrative sample; actual hold thresholds vary by campus."
+  },
+  {
+    "id": "faq-05",
+    "departmentId": "financial-aid",
+    "category": "financial",
+    "categoryLabel": "Financial Aid & Billing",
+    "type": "FAQ",
+    "question": "Why hasn't my scholarship or grant disbursed to my tuition bill yet?",
+    "answer": "Common reasons include incomplete verification documents, enrollment below the minimum required credit count (waitlisted courses do not count), or disbursement dates scheduled right after the add/drop census date.",
+    "samplePrompt": "My scholarship has not disbursed yet and the tuition bill due date is next week.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General financial aid standard."
+  },
+  {
+    "id": "faq-06",
+    "departmentId": "it-helpdesk",
+    "category": "it",
+    "categoryLabel": "IT & Campus Portal",
+    "type": "Procedure",
+    "question": "I got a new phone and lost access to my 2FA / authenticator app. How do I log in?",
+    "answer": "When switching phones, two-factor authentication tokens rarely transfer automatically. For security, you must verify your identity with the IT Service Desk to receive a temporary bypass code and register your new device.",
+    "steps": [
+      "Do not delete your old phone's authenticator until the new device works, if you still have the old phone.",
+      "Check whether you saved backup recovery codes during initial setup.",
+      "Contact the IT Service Desk by phone or in person with a valid photo ID.",
+      "Once enrolled on the new device, generate and store a fresh set of backup codes."
+    ],
+    "documents": ["Student or government photo ID", "Campus username"],
+    "samplePrompt": "I lost my phone and I am locked out of my authenticator app for student email login.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "Standard campus SSO/MFA security procedure."
+  },
+  {
+    "id": "faq-07",
+    "departmentId": "it-helpdesk",
+    "category": "it",
+    "categoryLabel": "IT & Campus Portal",
+    "type": "FAQ",
+    "question": "Campus Wi-Fi (eduroam) keeps rejecting my password after I changed it.",
+    "answer": "Your laptop or phone is likely trying to reconnect with the old cached password. Forget the eduroam network completely in your Wi-Fi settings, restart your device, and sign back in using your full campus email address and new password.",
+    "samplePrompt": "Campus wifi eduroam is not working after I reset my password.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General eduroam troubleshooting guidance."
+  },
+  {
+    "id": "faq-08",
+    "departmentId": "housing-dining",
+    "category": "housing",
+    "categoryLabel": "Housing & Dining",
+    "type": "Procedure",
+    "question": "How do I submit a dorm maintenance request for a leak, heating issue, or broken fixture?",
+    "answer": "Routine repairs should be logged through your residence hall's work order system so maintenance can track parts and entry permissions. Active flooding, electrical sparks, or broken exterior door locks should be called in immediately.",
+    "steps": [
+      "Take clear photos of the problem and note when it started.",
+      "Illustrative sample step: Open the Housing & Work Order Portal and select your hall, room number, and urgency level.",
+      "Clear valuables or clutter away from the repair area before technicians arrive.",
+      "Follow up with your ticket number if a non-urgent repair exceeds the posted turnaround window."
+    ],
+    "documents": ["Hall name & room number", "Photo of issue (optional)"],
+    "samplePrompt": "There is a water leak under my dorm sink and the heating is broken.",
+    "verificationStatus": "sample_placeholder",
+    "sourceNote": "Portal name and workflow are illustrative demo examples; check your residence hall handbook."
+  },
+  {
+    "id": "faq-09",
+    "departmentId": "housing-dining",
+    "category": "housing",
+    "categoryLabel": "Housing & Dining",
+    "type": "FAQ",
+    "question": "Can I switch rooms immediately if I am having a roommate conflict?",
+    "answer": "Most residence life offices require a structured mediation meeting with your Resident Assistant (RA) before approving a room change, subject to open bed space. However, if you experience threats, harassment, or safety concerns, contact Residence Life leadership or Campus Safety immediately for urgent assistance.",
+    "samplePrompt": "I am having an ongoing roommate conflict over noise and want to request a room change.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General residence life practice."
+  },
+  {
+    "id": "faq-10",
+    "departmentId": "health-counseling",
+    "category": "health",
+    "categoryLabel": "Health & Counseling",
+    "type": "FAQ",
+    "question": "Are visits to the campus counseling center confidential from professors and parents?",
+    "answer": "In general, licensed campus health and counseling records are confidential and are not shared with professors, advisors, or family members without your written permission, except where required by law (such as imminent risk of serious harm).",
+    "samplePrompt": "I am feeling overwhelmed with anxiety and want to book a confidential counseling appointment.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General confidentiality standard (e.g., HIPAA/FERPA principles in the US). Confirm local privacy laws with your clinic."
+  },
+  {
+    "id": "faq-11",
+    "departmentId": "health-counseling",
+    "category": "health",
+    "categoryLabel": "Health & Counseling",
+    "type": "FAQ",
+    "question": "How do I clear an immunization hold on my student account?",
+    "answer": "Obtain an official vaccination record signed by a healthcare provider, clinic, or school registry and upload it through your campus's secure patient health portal—not standard email. Allow a few business days for nurse verification.",
+    "samplePrompt": "I have an immunization hold and need to upload my vaccine record.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "Standard campus health clearance workflow."
+  },
+  {
+    "id": "faq-12",
+    "departmentId": "campus-safety",
+    "category": "safety",
+    "categoryLabel": "Safety & Emergency",
+    "type": "Procedure",
+    "question": "My laptop or wallet was stolen or went missing on campus. What should I do first?",
+    "answer": "Acting quickly improves recovery chances and protects your accounts. Freeze payment cards and campus IDs first, then file an official report with Campus Safety with exact time, location, and serial numbers.",
+    "steps": [
+      "Lock or freeze lost bank cards and deactivate your campus ID card.",
+      "Use device tracking (Find My / Find My Device) without confronting anyone yourself.",
+      "Check the building's front desk and Campus Safety Lost & Found.",
+      "File a formal incident report so you have a case number for insurance or police follow-up."
+    ],
+    "documents": ["Time & location details", "Device serial number or receipt"],
+    "samplePrompt": "My wallet and student ID went missing near the library and might be stolen.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General safety and loss-response guidance."
+  },
+  {
+    "id": "faq-13",
+    "departmentId": "campus-safety",
+    "category": "safety",
+    "categoryLabel": "Safety & Emergency",
+    "type": "FAQ",
+    "question": "How do I appeal a campus parking ticket?",
+    "answer": "Illustrative sample procedure: Submit an online appeal within 10 business days of the citation date with your ticket number, license plate, and factual evidence (such as a photo of obscured signage or a valid permit receipt).",
+    "samplePrompt": "I got a parking ticket even though I have a valid student parking permit.",
+    "verificationStatus": "sample_placeholder",
+    "sourceNote": "10-day appeal window is an illustrative sample; check the back of your actual citation."
+  },
+  {
+    "id": "faq-14",
+    "departmentId": "library",
+    "category": "library",
+    "categoryLabel": "Library & Research",
+    "type": "FAQ",
+    "question": "Why is an academic journal asking me to pay for an article off campus?",
+    "answer": "Publisher websites cannot detect your student affiliation when you browse from home Wi-Fi. Always start from your university library's catalog or database link (or connect to the campus VPN) so your login authenticates automatically.",
+    "samplePrompt": "I cannot access an IEEE research paper journal article from off campus.",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General academic library access guidance."
+  },
+  {
+    "id": "faq-15",
+    "departmentId": "library",
+    "category": "library",
+    "categoryLabel": "Library & Research",
+    "type": "FAQ",
+    "question": "What if my university library does not own a book or article I need?",
+    "answer": "Use Interlibrary Loan (ILL). Libraries partner with other universities to borrow books or scan journal articles for students, usually at no cost. Submit the title, author, and ISBN or DOI at least a week before your deadline.",
+    "samplePrompt": "How do I request a book through interlibrary loan for my research paper?",
+    "verificationStatus": "verified_general",
+    "sourceNote": "General library resource-sharing standard."
+  },
+  {
+    "id": "faq-16",
+    "departmentId": "career-services",
+    "category": "career",
+    "categoryLabel": "Career & Internships",
+    "type": "Procedure",
+    "question": "What should I bring to a resume review or internship advising appointment?",
+    "answer": "You do not need a polished final resume—a rough draft works fine. Bringing a specific job or internship posting helps advisors tailor your experience bullets and skills effectively.",
+    "steps": [
+      "Export your current resume or CV as a clean 1-page PDF (2 pages for graduate CVs).",
+      "Save links to 1–2 internships or part-time roles you want to apply for.",
+      "List any recent class projects, labs, or club roles you haven't written up yet.",
+      "Illustrative sample step: Book a 30-minute review slot in the Campus Job Board."
+    ],
+    "documents": ["Current resume draft (PDF)", "1–2 target job postings"],
+    "samplePrompt": "I want a resume review and mock interview before the upcoming career fair.",
+    "verificationStatus": "sample_placeholder",
+    "sourceNote": "Session length and portal name are illustrative demo details."
+  }
+]
