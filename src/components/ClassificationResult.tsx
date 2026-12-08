@@ -189,7 +189,45 @@ export function ClassificationResult({
         </div>
       )}
 
-      {result.status === 'unsupported' ? (
+      {result.status === 'emergency' && !activeCandidate ? (
+        <div className="bg-white border border-slate-200 rounded-xl p-5 sm:p-6 space-y-5">
+          <div className="space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+              <span className="font-semibold text-red-700">
+                Department classification unavailable
+              </span>
+              <span aria-hidden="true">·</span>
+              <span className="font-mono tabular-nums">{result.id}</span>
+            </div>
+            <h2 className="text-xl font-semibold text-slate-900">
+              No ordinary department recommendation generated
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed max-w-2xl">
+              {result.summaryReason}
+            </p>
+          </div>
+
+          {result.suggestions.length > 0 && (
+            <div className="border-t border-slate-200 pt-4">
+              <h3 className="text-sm font-semibold text-slate-900 mb-2">
+                Immediate next steps
+              </h3>
+              <ul className="space-y-1.5 text-sm text-slate-600 list-disc pl-5">
+                {result.suggestions.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <p className="border-t border-slate-200 pt-4 text-xs text-slate-500 leading-relaxed">
+            Reminder: CampusAssist does not process emergency reports, and phone numbers
+            listed elsewhere in the app directory are illustrative demo placeholders.
+            Always use official local emergency services or your institution&apos;s
+            verified emergency contacts.
+          </p>
+        </div>
+      ) : result.status === 'unsupported' ? (
         <div className="bg-white border border-slate-200 rounded-xl p-5 sm:p-6 space-y-5">
           <div className="flex items-start gap-3">
             <HelpCircle

@@ -393,6 +393,51 @@ export function classifyProblem(
     );
   }).sort((a, b) => b.score - a.score);
 
+  // Compute distinct department-level evidence across all playbooks for a department
+  // so multi-playbook departments (e.g. billing + scholarships) aren't split and undercounted,
+  // while preserving negative keyword penalties on each playbook's base score.
+  const deptEvidenceMap = new Map<
+    string,
+    { score: number; uniquePhrases: string[]; uniqueKeywords: string[] }
+  >();
+  for (const candidate of scored) {
+    const deptId = candidate.department.id;
+    const existing = deptEvidenceMap.get(deptId);
+
+    if (!existing) {
+      deptEvidenceMap.set(deptId, {
+        score: candidate.score,
+        uniquePhrases: [...candidate.matchedPhrases],
+        uniqueKeywords: [...candidate.matchedKeywords],
+      });
+      continue;
+    }
+
+    if (candidate.score <= 0) continue;
+
+    const seenPhrases = new Set(existing.uniquePhrases);
+    const seenKeywords = new Set(existing.uniqueKeywords);
+
+    let added = 0;
+    for (const phrase of candidate.matchedPhrases) {
+      if (!seenPhrases.has(phrase)) {
+        seenPhrases.add(phrase);
+        existing.uniquePhrases.push(phrase);
+        added += 4.5;
+      }
+    }
+    for (const kw of candidate.matchedKeywords) {
+      if (!seenKeywords.has(kw)) {
+        seenKeywords.add(kw);
+        existing.uniqueKeywords.push(kw);
+        added += 1.6;
+      }
+    }
+
+    const incremental = Math.min(candidate.score, added);
+    existing.score = Number((existing.score + incremental).toFixed(2));
+  }
+
   // Deduplicate alternatives by department (keeping highest-scoring playbook per dept first)
   const bestPerDept: ClassificationCandidate[] = [];
   const seenDepts = new Set<string>();
@@ -411,10 +456,52 @@ export function classifyProblem(
   if (emergency.triggered) {
     const preferredDeptId =
       emergency.preferredCategory === 'health' ? 'health-counseling' : 'campus-safety';
-    const emergencyCandidate =
-      bestPerDept.find((c) => c.department.id === preferredDeptId) ?? top;
+    const preferredCandidate = bestPerDept.find(
+      (c) => c.department.id === preferredDeptId
+    );
+    const hasGenuinePreferredPlaybook = Boolean(
+      preferredCandidate &&
+        preferredCandidate.score >= 3.8 &&
+        (preferredCandidate.matchedPhrases.length > 0 ||
+          preferredCandidate.matchedKeywords.length >= 2)
+    );
+
+    if (!hasGenuinePreferredPlaybook) {
+      return {
+        id: generateId(),
+        timestamp: new Date().toISOString(),
+        query: trimmed,
+        selectedCategory,
+        urgency: 'urgent',
+        status: 'emergency',
+        primaryMatch: null,
+        alternatives: [],
+        fallbackDepartment,
+        safetyAlert: {
+          triggered: true,
+          matchedTerms: emergency.matchedTerms,
+          message:
+            'Your message contains terms that may indicate an immediate safety or medical crisis. Do not wait for an email or online ticket—contact local emergency services (such as 911 or 112) or a 24/7 crisis hotline right away.',
+        },
+        summaryReason:
+          'Normal department classification is unavailable for this query because it triggered an immediate emergency alert and did not match an ordinary non-emergency support playbook. CampusAssist cannot dispatch responders or handle emergencies.',
+        suggestions: [
+          'Call local emergency services immediately (e.g., 911 in the US/Canada or 112 in the EU, UK, and India) if anyone is in danger or needs urgent medical help.',
+          'For an immediate mental health crisis, contact a 24/7 crisis hotline (e.g., call or text 988 in the US/Canada, or your local emergency helpline).',
+          'Use your institution’s verified official 24/7 campus emergency or public safety number (typically printed on the back of your student ID or official university homepage) rather than the illustrative demo contacts in this app.',
+          'If this is not an active emergency and you need routine administrative follow-up, rephrase your inquiry with the specific non-emergency support topic.',
+        ],
+      };
+    }
+
+    const emergencyCandidate = preferredCandidate as ClassificationCandidate;
     const secondary = bestPerDept
-      .filter((c) => c.department.id !== emergencyCandidate.department.id && c.score >= 2.0)
+      .filter(
+        (c) =>
+          c.department.id !== emergencyCandidate.department.id &&
+          c.score >= 4.5 &&
+          c.matchedPhrases.length > 0
+      )
       .slice(0, 2);
 
     return {
@@ -469,16 +556,30 @@ export function classifyProblem(
     };
   }
 
-  // Ambiguous / cross-department check
+  // Ambiguous / cross-department check using department-level evidence
+  const topEvidence = deptEvidenceMap.get(top.department.id);
+  const secondEvidence = second ? deptEvidenceMap.get(second.department.id) : undefined;
+  const topDeptScore = topEvidence?.score ?? top.score;
+  const secondDeptScore = secondEvidence?.score ?? second?.score ?? 0;
+
   const closeRunnerUp =
-    second &&
-    second.score >= 3.2 &&
-    (top.score - second.score <= 2.4 || second.score / top.score >= 0.72);
+    Boolean(second) &&
+    secondDeptScore >= 3.2 &&
+    (topDeptScore - secondDeptScore <= 2.4 || secondDeptScore / topDeptScore >= 0.72);
+
+  // Also flag genuine cross-department overlap when both departments independently
+  // match at least one specific phrase and the runner-up carries substantial evidence.
+  const dualDepartmentPhraseOverlap =
+    Boolean(second && topEvidence && secondEvidence) &&
+    (topEvidence?.uniquePhrases.length ?? 0) >= 1 &&
+    (secondEvidence?.uniquePhrases.length ?? 0) >= 1 &&
+    secondDeptScore >= 6.0 &&
+    secondDeptScore / topDeptScore >= 0.5;
 
   const meaningfulAlternatives = [second, third]
     .filter((c): c is ClassificationCandidate => Boolean(c && c.score >= 2.5));
 
-  if (closeRunnerUp && second) {
+  if ((closeRunnerUp || dualDepartmentPhraseOverlap) && second) {
     return {
       id: generateId(),
       timestamp: new Date().toISOString(),

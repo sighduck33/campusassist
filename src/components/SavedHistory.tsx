@@ -129,7 +129,9 @@ export function SavedHistory({
 
             const deptName = activeCandidate
               ? activeCandidate.department.name
-              : result.fallbackDepartment.name;
+              : result.status === 'emergency'
+                ? 'No department assigned'
+                : result.fallbackDepartment.name;
 
             const totalSteps = activeCandidate
               ? activeCandidate.playbook.nextSteps.length
